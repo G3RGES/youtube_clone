@@ -15,12 +15,12 @@ const Feed = () => {
   }, [selectedCategory]);
 
   return (
-    <Stack sx={{ flexDirection: { sx: "column", md: "row" } }}>
+    <Stack sx={{ flexDirection: { xs: "column", md: "row" } }}>
       <Box
         sx={{
-          height: { sx: "auto", md: "92vh" },
+          height: { xs: "auto", md: "92vh" },
           borderRight: "1px solid #3d3d3d",
-          px: { sx: 0, md: 2 },
+          px: { xs: 0, md: 2 },
         }}
       >
         <Sidebar
@@ -35,12 +35,10 @@ const Feed = () => {
           Copyright 2023 G3RGES
         </Typography>
       </Box>
-      <Box p={2} sx={{ overflowY: "auto", height: "90vh", flex: 2 }}>
+      <Box sx={{ p: 2, overflowY: "auto", height: "90vh", flex: 2 }}>
         <Typography
           variant="h4"
-          fontWeight="bold"
-          mb={2}
-          sx={{ color: "white" }}
+          sx={{ fontWeight: "bold", mb: 2, color: "white" }}
         >
           {selectedCategory}
           <span style={{ color: "#FC1503" }}> videos</span>

@@ -45,7 +45,7 @@ const ChannelCard = ({ channelDetail, marginTop }) => (
           <CheckCircle sx={{ fontSize: 15, color: "gray", ml: "5px" }} />
         </Typography>
         {channelDetail?.statistics?.subscriberCount && (
-          <Typography variant="body2" color="#fefefe">
+          <Typography variant="body2" sx={{ color: "#fefefe" }}>
             {parseInt(
               channelDetail?.statistics?.subscriberCount
             ).toLocaleString()}{" "}

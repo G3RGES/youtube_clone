@@ -16,8 +16,8 @@ const SearchFeed = () => {
   }, [searchTerm]);
 
   return (
-    <Box p={2} sx={{ overflowY: "auto", height: "90vh", flex: 2 }}>
-      <Typography variant="h4" fontWeight="bold" mb={2} sx={{ color: "white" }}>
+    <Box sx={{ p: 2, overflowY: "auto", height: "90vh", flex: 2 }}>
+      <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2, color: "white" }}>
         Search Results For
         <span style={{ color: "#FC1503" }}> {searchTerm} </span> Videos
       </Typography>

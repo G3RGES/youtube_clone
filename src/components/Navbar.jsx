@@ -6,9 +6,9 @@ import { SearchBar } from "./SearchBar";
 const Navbar = () => (
   <Stack
     direction="row"
-    alignItems="center"
-    p={2}
     sx={{
+      alignItems: "center",
+      p: 2,
       position: "sticky",
       background: "#000",
       top: 0,

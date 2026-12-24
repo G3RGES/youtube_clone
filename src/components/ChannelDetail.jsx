@@ -20,7 +20,7 @@ const ChannelDetail = () => {
   }, [id]);
 
   return (
-    <Box minHeight="95vh">
+    <Box sx={{ minHeight: "95vh" }}>
       <Box>
         <div
           style={{
@@ -32,7 +32,7 @@ const ChannelDetail = () => {
         />
         <ChannelCard channelDetail={channelDetail} marginTop="-110px" />
       </Box>
-      <Box display="flex" p="2">
+      <Box sx={{ display: "flex", p: 2 }}>
         <Box sx={{ mr: { sm: "100px", md: "0" } }} />
         <Videos videos={videos} />
       </Box>
