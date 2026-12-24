@@ -7,8 +7,7 @@ const options = {
     maxResults: "50",
   },
   headers: {
-    // "X-RapidAPI-Key": process.env.REACT_APP_RAPID_API_KEY,
-    "X-RapidAPI-Key": "01fafa356amshb4e57a5ba27eb4cp1a95d7jsn51e6634512d8",
+    "X-RapidAPI-Key": import.meta.env.VITE_RAPID_API_KEY,
     "X-RapidAPI-Host": "youtube-v31.p.rapidapi.com",
   },
 };
